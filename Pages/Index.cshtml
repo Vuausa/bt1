@@ -1,0 +1,88 @@
+@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Trang chủ - Tin tức mới nhất";
+}
+
+<!-- Main News Hero Section -->
+<section class="vne-hero-section">
+    <div class="vne-hero-image-wrapper">
+        <a href="#">
+            <img src="~/images/song_hong_landscape.png" 
+                 class="vne-hero-image" 
+                 alt="Phối cảnh quy hoạch Trục cảnh quan sông Hồng" 
+                 loading="eager" />
+        </a>
+    </div>
+    
+    <div class="vne-hero-content">
+        <h1 class="vne-hero-title">
+            <a href="#">
+                'Ưu tiên tái định cư trước khi triển khai Trục cảnh quan sông Hồng'
+            </a>
+        </h1>
+        <p class="vne-hero-desc">
+            Hà Nội sẽ ưu tiên xây dựng các khu tái định cư trước khi triển khai Trục Đại lộ cảnh quan sông Hồng - dự án hơn 11.400 ha, liên quan khoảng 247.000 dân ven sông, thực hiện giai đoạn 2026-2038.
+        </p>
+        <div class="vne-time-badge">
+            <span class="vne-pulse-dot"></span>
+            <span>1h trước</span>
+        </div>
+    </div>
+</section>
+
+<!-- Separator Line -->
+<div class="vne-divider"></div>
+
+<!-- Sub-Articles Grid Section -->
+<section class="vne-grid-columns">
+    <!-- Article Column 1 -->
+    <article class="vne-col-article">
+        <h2 class="vne-col-title">
+            <a href="#">Hà Nội giải phóng mặt bằng cho hơn 1.400 dự án</a>
+        </h2>
+        <div class="vne-col-image-wrapper">
+            <a href="#">
+                <img src="~/images/hanoi_demolition.png" 
+                     class="vne-col-image" 
+                     alt="Giải phóng mặt bằng tại Hà Nội" 
+                     loading="lazy" />
+            </a>
+        </div>
+    </article>
+
+    <!-- Article Column 2 -->
+    <article class="vne-col-article">
+        <h2 class="vne-col-title">
+            <a href="#">TP HCM siết kiểm soát người nhập cảnh phòng Ebola</a>
+        </h2>
+        <div class="vne-col-image-wrapper">
+            <a href="#">
+                <img src="~/images/airport_health_check.png" 
+                     class="vne-col-image" 
+                     alt="Kiểm soát y tế tại sân bay Tân Sơn Nhất" 
+                     loading="lazy" />
+            </a>
+        </div>
+    </article>
+
+    <!-- Opinion Column 3 (Góc nhìn) -->
+    <aside class="vne-opinion-card">
+        <div class="vne-opinion-label">Góc nhìn</div>
+        <h2 class="vne-opinion-title">
+            <a href="#">'Bóc lột' trên YouTube</a>
+        </h2>
+        <p class="vne-opinion-desc">
+            Khi cỗ máy Content ID của YouTube bị trục lợi, nhiều nghệ sĩ...
+        </p>
+        <div class="vne-opinion-footer">
+            <span class="vne-opinion-author">Hoàng Hà</span>
+            <a href="#" class="vne-opinion-comments" title="Xem bình luận">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18zM18 14H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/>
+                </svg>
+                <span>24</span>
+            </a>
+        </div>
+    </aside>
+</section>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - VNExpress Clone</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/WebApplication2.styles.css" asp-append-version="true" />
+</head>
+<body>
+    <header class="vne-header">
+        <div class="vne-nav-container">
+            <ul class="vne-nav-list">
+                <li class="vne-nav-item">
+                    <a class="vne-nav-link vne-home-icon" asp-area="" asp-page="/Index" title="Trang chủ">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+                        </svg>
+                    </a>
+                </li>
+                <li class="vne-nav-item"><a class="vne-nav-link" href="#">VnE-GO</a></li>
+                <li class="vne-nav-item"><a class="vne-nav-link" href="#">Thời sự</a></li>
+                <li class="vne-nav-item"><a class="vne-nav-link" href="#">Thế giới</a></li>
+                <li class="vne-nav-item"><a class="vne-nav-link" href="#">Kinh doanh</a></li>
+                <li class="vne-nav-item"><a class="vne-nav-link" href="#">Khoa học công nghệ</a></li>
+                <li class="vne-nav-item"><a class="vne-nav-link" href="#">Góc nhìn</a></li>
+                <li class="vne-nav-item"><a class="vne-nav-link" href="#">Spotlight</a></li>
+                <li class="vne-nav-item"><a class="vne-nav-link" href="#">Bất động sản</a></li>
+                <li class="vne-nav-item"><a class="vne-nav-link" href="#">Sức khỏe</a></li>
+                <li class="vne-nav-item"><a class="vne-nav-link" href="#">Giải trí</a></li>
+                <li class="vne-nav-item"><a class="vne-nav-link" href="#">Thể thao</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <div class="vne-container">
+        <main role="main">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="vne-footer">
+        <div class="vne-container text-center">
+            <p>&copy; 2026 - VNExpress Clone - Thiết kế bởi Antigravity. <a asp-area="" asp-page="/Privacy">Chính sách bảo mật</a></p>
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
